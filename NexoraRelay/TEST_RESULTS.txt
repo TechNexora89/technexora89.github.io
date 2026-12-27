@@ -1,0 +1,9 @@
+Verified:
+- JS syntax check and engine assertions: baseline 50 rows / 42 accepted / 8 rejected / $8,021 clean amount / 84%; reason checks, region scope, rule changes, validation, CSV parsing and spreadsheet formula mitigation.
+- Python CLI produced example output files.
+- Local Python API results matched the JavaScript engine in full (clean/rejected/filtered rows, stats, reasons, category totals) on baseline, EU region-only, and relaxed rule configurations.
+- HTTP home returned 200; SQLite returned all three verified execution summaries.
+Not verified:
+- Full in-browser interaction and visual rendering due to unavailable Chromium executable in the build environment.
+- Public GitHub deployment, production security and external integration (out of scope).
+- All five page templates rendered without exception in a lightweight DOM stub (not a visual browser test).

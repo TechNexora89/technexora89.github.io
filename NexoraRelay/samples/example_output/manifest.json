@@ -1,0 +1,38 @@
+{
+  "config": {
+    "minQty": 1,
+    "maxQty": 100,
+    "priceTolerance": 20,
+    "requireEmail": true,
+    "dedupe": true,
+    "strictPrice": true,
+    "normalize": true,
+    "region": "ALL"
+  },
+  "stats": {
+    "input": 50,
+    "catalog": 6,
+    "normalized": 7,
+    "joined": 49,
+    "accepted": 42,
+    "rejected": 8,
+    "skipped": 0,
+    "total": 8021.0,
+    "quality": 84.0
+  },
+  "reasons": {
+    "Quantity outside rule": 2,
+    "Unknown SKU": 1,
+    "Invalid email": 1,
+    "Price variance": 1,
+    "Invalid unit price": 1,
+    "Duplicate order ID": 1,
+    "Missing order ID": 1
+  },
+  "categories": {
+    "Home": 1509.0,
+    "Electronics": 4972.0,
+    "Office": 384.0,
+    "Accessories": 1156.0
+  }
+}

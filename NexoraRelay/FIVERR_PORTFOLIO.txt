@@ -1,0 +1,20 @@
+PROJECT NAME
+NexoraRelay - Data Integration & ETL Studio
+
+DESCRIPTION
+NexoraRelay is an independent data integration and quality automation platform designed to transform raw commerce records into validated, enriched business datasets. It addresses common challenges in manual data operations, including inconsistent records, invalid quantities, duplicate order IDs, unknown product references and pricing anomalies.
+
+The visual pipeline combines CSV ingestion, configurable normalization, SKU enrichment, rule-based validation, record quarantine and export-ready data products. Users can adjust validation rules, filter regions, inspect rejected records, restore prior configurations and export execution manifests.
+
+The browser demo runs locally using JavaScript. An independent Python engine, local verification API and SQLite-backed run summaries provide reproducible batch processing and execution tracking.
+
+Tests using synthetic data processed 50 orders, accepted 42 and quarantined 8, with an 84% quality rate. The Python and JavaScript engines agreed across three tested configurations.
+
+Independent portfolio prototype. Proposed custom implementation estimate: $950 and 14–21 days, not a paid client engagement or actual project duration.
+
+ATTACHMENTS
+1. Pipeline studio (main view, zoom 80–90% if needed).
+2. Quality center with rejected record reasons.
+3. Source library showing both input collections.
+4. Run history after changing and executing rules.
+5. Data products with reports and category chart.

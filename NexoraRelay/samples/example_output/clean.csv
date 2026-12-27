@@ -1,0 +1,43 @@
+order_id,sku,qty,unit_price,email,region,product,category,standard_price,net_amount
+ORD-10401,AX-101,1,39.0,buyer1@example.test,EU,Arc desk lamp,Home,39.0,39.0
+ORD-10402,AX-102,2,89.0,buyer2@example.test,NA,Studio keyboard,Electronics,89.0,178.0
+ORD-10403,AX-103,3,12.0,buyer3@example.test,APAC,Field notebook,Office,12.0,36.0
+ORD-10404,AX-104,4,59.0,buyer4@example.test,EU,Meridian stand,Electronics,59.0,236.0
+ORD-10405,AX-105,5,24.0,buyer5@example.test,NA,Canvas organizer,Home,24.0,120.0
+ORD-10407,AX-101,7,39.0,buyer7@example.test,EU,Arc desk lamp,Home,39.0,273.0
+ORD-10408,AX-102,8,89.0,buyer8@example.test,NA,Studio keyboard,Electronics,89.0,712.0
+ORD-10409,AX-103,1,12.0,buyer9@example.test,APAC,Field notebook,Office,12.0,12.0
+ORD-10410,AX-104,2,59.0,buyer10@example.test,EU,Meridian stand,Electronics,59.0,118.0
+ORD-10411,AX-105,3,24.0,buyer11@example.test,NA,Canvas organizer,Home,24.0,72.0
+ORD-10412,AX-106,4,34.0,buyer12@example.test,APAC,Travel case,Accessories,34.0,136.0
+ORD-10414,AX-102,6,89.0,buyer14@example.test,NA,Studio keyboard,Electronics,89.0,534.0
+ORD-10415,AX-103,7,12.0,buyer15@example.test,APAC,Field notebook,Office,12.0,84.0
+ORD-10416,AX-104,8,59.0,buyer16@example.test,EU,Meridian stand,Electronics,59.0,472.0
+ORD-10417,AX-105,1,24.0,buyer17@example.test,NA,Canvas organizer,Home,24.0,24.0
+ORD-10418,AX-106,2,34.0,buyer18@example.test,APAC,Travel case,Accessories,34.0,68.0
+ORD-10420,AX-102,4,89.0,buyer20@example.test,NA,Studio keyboard,Electronics,89.0,356.0
+ORD-10421,AX-103,5,12.0,buyer21@example.test,APAC,Field notebook,Office,12.0,60.0
+ORD-10422,AX-104,6,59.0,buyer22@example.test,EU,Meridian stand,Electronics,59.0,354.0
+ORD-10423,AX-105,7,24.0,buyer23@example.test,NA,Canvas organizer,Home,24.0,168.0
+ORD-10424,AX-106,8,34.0,buyer24@example.test,APAC,Travel case,Accessories,34.0,272.0
+ORD-10425,AX-101,1,39.0,buyer25@example.test,EU,Arc desk lamp,Home,39.0,39.0
+ORD-10426,AX-102,2,89.0,buyer26@example.test,NA,Studio keyboard,Electronics,89.0,178.0
+ORD-10427,AX-103,3,12.0,buyer27@example.test,APAC,Field notebook,Office,12.0,36.0
+ORD-10429,AX-105,5,24.0,buyer29@example.test,NA,Canvas organizer,Home,24.0,120.0
+ORD-10430,AX-106,6,34.0,buyer30@example.test,APAC,Travel case,Accessories,34.0,204.0
+ORD-10431,AX-101,7,39.0,buyer31@example.test,EU,Arc desk lamp,Home,39.0,273.0
+ORD-10433,AX-103,1,12.0,buyer33@example.test,APAC,Field notebook,Office,12.0,12.0
+ORD-10434,AX-104,2,59.0,buyer34@example.test,EU,Meridian stand,Electronics,59.0,118.0
+ORD-10435,AX-105,3,24.0,buyer35@example.test,NA,Canvas organizer,Home,24.0,72.0
+ORD-10436,AX-106,4,34.0,buyer36@example.test,APAC,Travel case,Accessories,34.0,136.0
+ORD-10438,AX-102,6,89.0,buyer38@example.test,NA,Studio keyboard,Electronics,89.0,534.0
+ORD-10439,AX-103,7,12.0,buyer39@example.test,APAC,Field notebook,Office,12.0,84.0
+ORD-10440,AX-104,8,59.0,buyer40@example.test,EU,Meridian stand,Electronics,59.0,472.0
+ORD-10441,AX-105,1,24.0,buyer41@example.test,NA,Canvas organizer,Home,24.0,24.0
+ORD-10442,AX-106,2,34.0,buyer42@example.test,APAC,Travel case,Accessories,34.0,68.0
+ORD-10443,AX-101,3,39.0,buyer43@example.test,EU,Arc desk lamp,Home,39.0,117.0
+ORD-10444,AX-102,4,89.0,buyer44@example.test,NA,Studio keyboard,Electronics,89.0,356.0
+ORD-10445,AX-103,5,12.0,buyer45@example.test,APAC,Field notebook,Office,12.0,60.0
+ORD-10446,AX-104,6,59.0,buyer46@example.test,EU,Meridian stand,Electronics,59.0,354.0
+ORD-10447,AX-105,7,24.0,buyer47@example.test,NA,Canvas organizer,Home,24.0,168.0
+ORD-10448,AX-106,8,34.0,buyer48@example.test,APAC,Travel case,Accessories,34.0,272.0

@@ -1,0 +1,10 @@
+{
+  "minQty": 1,
+  "maxQty": 100,
+  "priceTolerance": 20,
+  "requireEmail": true,
+  "dedupe": true,
+  "strictPrice": true,
+  "normalize": true,
+  "region": "ALL"
+}
