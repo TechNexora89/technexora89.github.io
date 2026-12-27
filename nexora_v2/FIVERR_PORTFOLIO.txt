@@ -1,0 +1,22 @@
+Use these as independent concept/demo projects only after reviewing and running them yourself.
+Do not label them "Made on Fiverr" or claim client results.
+
+1. NexoraFlow — Workflow Automation Prototype
+A configurable support workflow that accepts text, routes requests, flags urgent keywords, extracts a short summary and generates an editable-draft concept for review. Results can be exported as JSON. The browser demo uses local deterministic rules; a separate Python CLI includes optional AI API integration, not live-tested.
+Media: assets/flow.png
+
+2. NexoraData — Business Analytics and CSV Automation
+A browser-based dashboard that imports CSV, validates records, detects duplicate identifiers, aggregates revenue and exports clean and rejected records. Includes a Python implementation. Synthetic demonstration: 8 valid records, 2 rejected, $1,840 processed in sample revenue.
+Media: assets/data.png
+
+3. NexoraSky — Aviation Operations Management Prototype
+A fictional fleet scheduling demo with flight creation, cancellation and status changes, aircraft overlap validation, an allocation overview and CSV export. It is a local planning prototype, not real-world aviation dispatch software.
+Media: assets/sky.png
+
+4. NexoraStudio — Brand Identity and Motion Design
+Two original fictional visual identity concepts with custom typography, brand marks and color palettes, plus an eight-second silent motion-design sample. No third-party client commissions.
+Media: assets/studio.png, assets/aurora-brand.png, assets/vertex-brand.png, assets/nexora-motion.mp4
+
+5. NexoraFinance — Expense Management Web Prototype
+A responsive mobile-style dashboard for manually entering income and expenses, tracking a spending budget, visualizing categories and exporting a CSV ledger. It uses local browser storage when available, with no bank connection or real-money operations.
+Media: assets/finance.png
