@@ -1,0 +1,13 @@
+PROJECT NAME
+NexoraProof - Invoice Reconciliation Platform
+
+DESCRIPTION
+NexoraProof is an independent procurement automation prototype designed to investigate discrepancies between purchase orders, goods receipts and supplier invoices. It provides a three-way matching engine, exception prioritization, evidence comparisons, configurable price tolerance, review decisions, a local audit trail and exportable CSV reports.
+
+The interactive workbench processes structured input files directly in the browser and includes an independent Python reconciliation engine with an optional local verification API. It identifies possible duplicate invoices, missing source records, quantity mismatches and pricing variances using deterministic rules. Review actions require a written reason and never initiate payments. Synthetic procurement records demonstrate the workflow without exposing client data.
+
+The project focuses on explainable automation, practical Python software development and a polished corporate interface. It is a portfolio prototype, not a live production accounting system.
+
+ATTACHMENTS
+Capture actual screenshots of: control center; INV-8102 evidence comparison; audit trail after recording a review decision; source import screen.
+Estimated custom-prototype quote: $400–500. No paid client engagement.

@@ -1,0 +1,16 @@
+const {chromium}=require('playwright');
+const path=require('path'),assert=require('assert/strict'),fs=require('fs');
+(async()=>{const b=await chromium.launch({headless:true,args:['--no-sandbox']});
+const p=await b.newPage({viewport:{width:1280,height:960},deviceScaleFactor:1,acceptDownloads:true});
+fs.mkdirSync(path.join(__dirname,'portfolio'),{recursive:true});const errors=[];p.on('pageerror',e=>errors.push(e.message));let root=__dirname;
+await p.goto('file://'+root+'/index.html');await p.screenshot({path:root+'/portfolio/01_control_center.png'});assert.equal(await p.locator('tbody tr').count(),12);
+await p.locator('[data-open="INV-8102"]').click();await p.screenshot({path:root+'/portfolio/02_evidence_review.png'});assert.match(await p.locator('#drawer').innerText(),/Quantity not received/);
+await p.locator('#note').fill('Hold until remaining eight sensors are received.');await p.locator('[data-decision="Held"]').click();assert.equal(await p.locator('#navCount').innerText(),'5');
+await p.locator('[data-page="audit"]').click();assert.match(await p.locator('tbody').innerText(),/Hold until remaining/);await p.screenshot({path:root+'/portfolio/03_audit_trail.png'});
+await p.reload();await p.locator('[data-page="audit"]').click();assert.equal(await p.locator('tbody tr').count(),1);
+await p.locator('[data-page="sources"]').click();await p.screenshot({path:root+'/portfolio/04_source_import.png'});
+await p.locator('#file-orders').setInputFiles(root+'/samples/orders.csv');await p.waitForTimeout(250);assert.equal(await p.locator('#navCount').innerText(),'6');
+await p.locator('#tolerance').selectOption('10');await p.waitForTimeout(100);
+const [dl]=await Promise.all([p.waitForEvent('download'),p.locator('#export').click()]);assert.equal(dl.suggestedFilename(),'NexoraProof_review.csv');
+await p.setViewportSize({width:390,height:844});await p.locator('[data-page="overview"]').click();assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),390);
+assert.deepEqual(errors,[]);await b.close();console.log('Browser checks passed: evidence, decision, audit persistence, CSV import/export, mobile overflow.');})().catch(e=>{console.error(e);process.exit(1)});

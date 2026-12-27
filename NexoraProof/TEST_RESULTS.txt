@@ -1,0 +1,11 @@
+Verified in this workspace:
+- Node syntax validation for app.js.
+- JavaScript engine test assertions: 12 sample invoices, 6 automatically matched, 6 exception-bearing, $11,280 estimated potential exposure; specific exception rules, tolerance, CSV round-trip and validation.
+- Python CLI: 12 invoices, 6 require review.
+- Optional local HTTP server responds to GET / with HTTP 200.
+- Python POST /api/verify and browser JavaScript engine results agree for all 12 sample invoices on identifier, invoice total, estimated exposure, status and exception codes.
+
+Not verified here:
+- Automated Chromium visual/interaction test: browser executable absent. The optional test_browser.cjs is included to run on a machine with Playwright/Chromium installed (npm install playwright; npx playwright install chromium; node test_browser.cjs).
+- GitHub Pages deployment (user must upload).
+- Production security, PDF OCR, ERP/payment integration (out of scope).

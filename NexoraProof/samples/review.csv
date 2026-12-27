@@ -1,0 +1,13 @@
+invoice,po,vendor,total,exposure,match_status,exceptions
+INV-8101,PO-2401,Aster Office Supply,3700.00,0.00,Matched,
+INV-8102,PO-2402,Meridian Components,4800.00,960.00,High risk,RECEIPT_QTY
+INV-8103,PO-2403,Northwind Packaging,4000.00,0.00,Matched,
+INV-8104,PO-2404,Forma Systems,5700.00,660.00,Review,PRICE
+INV-8105,PO-2405,Cobalt Logistics,2760.00,0.00,Matched,
+INV-8106,PO-2406,Aster Office Supply,2400.00,0.00,Matched,
+INV-8107,PO-2407,Meridian Components,4160.00,4160.00,High risk,NO_RECEIPT
+INV-8108,PO-2408,Northwind Packaging,2400.00,0.00,Matched,
+INV-8109,PO-2409,Forma Systems,6200.00,0.00,Matched,
+INV-8110,PO-2401,Aster Office Supply,3700.00,3700.00,High risk,DUPLICATE
+INV-8111,PO-9999,Delta Services,1800.00,1800.00,High risk,NO_PO
+INV-8112,PO-2406,Aster Office Supply,2304.00,0.00,Review,PO_QTY
