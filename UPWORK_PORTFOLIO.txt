@@ -1,0 +1,26 @@
+NEXORATECH | UPWORK PORTFOLIO ENTRIES
+These are independent demo projects, not previous client work. Use the corresponding PNG under media/.
+
+PROJECT 1
+Title: Python Sales Reporting & CSV Automation
+Role: Independent portfolio project
+Description:
+A Python workflow that validates sales records, rejects malformed entries, calculates revenue by category and creates Excel-compatible CSV summaries plus an HTML dashboard. The demonstration processed 12 valid sample rows, flagged one invalid record and calculated $3,553.00 in synthetic sales. The workflow uses decimal arithmetic and reusable CSV parsing.
+Skills: Python, Automation, CSV, Data Processing, Reporting
+Cover: 01_Sales_Automation.png
+
+PROJECT 2
+Title: REST API to CSV Inventory Synchronization
+Role: Independent portfolio project
+Description:
+A Python integration that normalizes inventory JSON, merges duplicate SKUs, flags low stock and exports a structured CSV and HTML report. The offline demonstration processed eight fixture records into seven unique products. A configurable HTTP endpoint is supported; live endpoint testing is pending.
+Skills: Python, API Integration, JSON, Data Extraction, Automation
+Cover: 02_API_Integration.png
+
+PROJECT 3
+Title: Support Ticket Triage & AI-Ready Workflow
+Role: Independent portfolio project
+Description:
+A support workflow that routes incoming tickets into billing, technical, order and general queues, flags high-priority requests and exports a report. The tested offline rules demo routes eight synthetic tickets. An optional OpenAI API integration is included but has not been live-tested with credentials. The demo illustrates the workflow without claiming AI accuracy or client outcomes.
+Skills: Python, Workflow Automation, API Integration, CSV, Data Processing
+Cover: 03_Ticket_Triage.png

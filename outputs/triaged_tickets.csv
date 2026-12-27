@@ -1,0 +1,9 @@
+ticket_id,message,category,priority
+T-101,I was charged twice for my subscription.,Billing,High
+T-102,Urgent login error prevents work.,Technical,High
+T-103,Can you send the order tracking information?,Order,Normal
+T-104,What are your support hours?,General,Normal
+T-105,Please send a copy of my invoice.,Billing,Normal
+T-106,My app crashes when loading the dashboard.,Technical,Normal
+T-107,Can I change the delivery address?,Order,Normal
+T-108,I cannot access my account after password reset.,Technical,High

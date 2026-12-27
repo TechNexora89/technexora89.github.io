@@ -1,0 +1,15 @@
+from pathlib import Path
+from html import escape
+ROOT = Path(__file__).resolve().parents[1]
+OUT=ROOT/'outputs'; OUT.mkdir(exist_ok=True)
+SAMPLES=ROOT/'samples'
+def e(x): return escape(str(x))
+STYLE="""*{box-sizing:border-box}body{margin:0;background:#0b1120;color:#e5edf8;font:16px/1.5 system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:52px 64px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #293750;padding-bottom:18px}.brand{font-weight:800;font-size:24px;letter-spacing:-.8px}.brand span{color:#74d5ff}.tag{font-size:12px;letter-spacing:1.5px;color:#9aabc5;text-transform:uppercase}h1{font-size:44px;letter-spacing:-2px;line-height:1.1;margin:35px 0 10px}p{color:#a6b6ce;margin:0 0 25px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0}.metric,.panel{background:#141f32;border:1px solid #283850;border-radius:14px;padding:22px}.metric small{color:#9aabc5;font-size:13px}.metric strong{display:block;font-size:34px;color:#81ddff;margin-top:4px}h2{font-size:20px;margin:0 0 15px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #293750}th{color:#a6b6ce;font-size:12px;text-transform:uppercase;letter-spacing:.5px}tr:last-child td{border:0}.barrow{display:grid;grid-template-columns:145px 1fr 100px;gap:12px;align-items:center;margin:12px 0}.track{background:#27364c;height:12px;border-radius:20px;overflow:hidden}.fill{background:linear-gradient(90deg,#38bdf8,#5eead4);height:100%;border-radius:20px}.foot{color:#91a3bf;font-size:12px;margin-top:22px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.pill{color:#9ce5ff;background:#203854;padding:4px 9px;border-radius:12px;font-size:12px}@media(max-width:700px){main{padding:24px}.metrics,.grid{grid-template-columns:1fr}h1{font-size:34px}.barrow{grid-template-columns:90px 1fr 70px}}"""
+def table(headers, rows):
+    return '<table><thead><tr>'+''.join('<th>'+e(x)+'</th>' for x in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+e(v)+'</td>' for v in r)+'</tr>' for r in rows)+'</tbody></table>'
+def bars(items, fmt=lambda x:str(x)):
+    maximum=max((v for _,v in items),default=1) or 1
+    return ''.join(f'<div class="barrow"><span>{e(k)}</span><div class="track"><div class="fill" style="width:{max(0,v/maximum*100):.2f}%"></div></div><span>{e(fmt(v))}</span></div>' for k,v in items)
+def report(filename,title,subtitle,metrics,content,foot):
+    page=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}</title><style>{STYLE}</style></head><body><main><header><div class="brand">Nexora<span>Tech</span></div><div class="tag">Portfolio / Demonstration</div></header><h1>{e(title)}</h1><p>{e(subtitle)}</p><section class="metrics">'+''.join(f'<div class="metric"><small>{e(k)}</small><strong>{e(v)}</strong></div>' for k,v in metrics)+f'</section>{content}<div class="foot">{e(foot)}</div></main></body></html>'
+    (OUT/filename).write_text(page,encoding='utf-8')
